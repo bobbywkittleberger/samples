@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice id="INV-1048" currency="USD" status="paid">
+  <customer id="CUST-22">
+    <name>Example Studio</name>
+    <email>billing@example.com</email>
+  </customer>
+
+  <items>
+    <item sku="DESIGN-001" quantity="2">
+      <description>Landing page design</description>
+      <unitPrice>450.00</unitPrice>
+    </item>
+
+    <item sku="HOST-012" quantity="1">
+      <description>One year static hosting</description>
+      <unitPrice>120.00</unitPrice>
+    </item>
+  </items>
+
+  <subtotal>1020.00</subtotal>
+  <tax>81.60</tax>
+  <total>1101.60</total>
+</invoice>

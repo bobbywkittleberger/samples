@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Flipper File Updates</title>
+    <link>https://flipperfile.com</link>
+    <description>Recent file conversion tools and examples.</description>
+    <language>en-us</language>
+
+    <item>
+      <title>New XML Formatter Tool</title>
+      <link>https://flipperfile.com/xml-formatter</link>
+      <description>Format messy XML directly in your browser.</description>
+      <pubDate>Thu, 14 May 2026 10:00:00 -0500</pubDate>
+    </item>
+
+    <item>
+      <title>Sample Files Added</title>
+      <link>https://flipperfile.com/sample-files</link>
+      <description>Download small files for testing converters and parsers.</description>
+      <pubDate>Thu, 14 May 2026 11:30:00 -0500</pubDate>
+    </item>
+  </channel>
+</rss>

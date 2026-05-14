@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lib:library
+  xmlns:lib="https://example.com/library"
+  xmlns:meta="https://example.com/metadata">
+
+  <lib:book meta:id="BK-1001">
+    <lib:title>XML for Practical Testing</lib:title>
+    <lib:author>Jordan Lee</lib:author>
+    <meta:created>2026-05-14</meta:created>
+    <meta:format>hardcover</meta:format>
+  </lib:book>
+
+  <lib:book meta:id="BK-1002">
+    <lib:title>Browser-Based File Tools</lib:title>
+    <lib:author>Sam Carter</lib:author>
+    <meta:created>2026-05-14</meta:created>
+    <meta:format>ebook</meta:format>
+  </lib:book>
+</lib:library>

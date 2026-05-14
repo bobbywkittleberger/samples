@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="article.css"?>
+
+<article id="xml-sample-5">
+  <!-- This sample shows comments, CDATA, nested tags, and mixed text content. -->
+
+  <title>Using XML in Browser Tools</title>
+
+  <summary>
+    XML is still useful for feeds, configuration files, exports, and structured document data.
+  </summary>
+
+  <content>
+    <section order="1">
+      <heading>Why XML samples matter</heading>
+      <paragraph>
+        Test files help confirm that a parser handles elements, attributes, comments,
+        and special text correctly.
+      </paragraph>
+    </section>
+
+    <section order="2">
+      <heading>CDATA example</heading>
+      <code><![CDATA[
+const parser = new DOMParser();
+const xml = parser.parseFromString(fileText, "application/xml");
+console.log(xml.documentElement.nodeName);
+      ]]></code>
+    </section>
+
+    <section order="3">
+      <heading>Mixed content example</heading>
+      <paragraph>
+        This paragraph includes <strong>inline markup</strong> inside regular text.
+      </paragraph>
+    </section>
+  </content>
+
+  <tags>
+    <tag>xml</tag>
+    <tag>sample-file</tag>
+    <tag>browser-tools</tag>
+  </tags>
+</article>
